@@ -1,0 +1,48 @@
+BEFORE CLEANING
+
+   branch      day orders revenue  rating
+0  Riyadh   Sunday    150    1800     4.6
+1  riyadh   Monday    160    1920     4.5
+2  Jeddah   Sunday    120    1440     4.1
+3  Jeddah   Sunday    120    1440     4.1
+4  Dammam  Tuesday   9999    2160     4.7
+
+Missing Values
+branch     0
+day        0
+orders     1
+revenue    1
+rating     1
+dtype: int64
+
+Data Types
+branch         str
+day            str
+orders         str
+revenue        str
+rating     float64
+dtype: object
+
+Duplicate Rows
+1
+
+Converted orders and revenue to numbers
+
+Cleaned branch names
+
+Removed invalid values
+
+Removed duplicate rows
+
+Outliers
+   branch      day  orders  revenue  rating
+4  Dammam  Tuesday  9999.0   2160.0     4.7
+
+AFTER CLEANING
+
+   branch      day  orders  revenue  rating
+0  Riyadh   Sunday   150.0   1800.0     4.6
+1  Riyadh   Monday   160.0   1920.0     4.5
+2  Jeddah   Sunday   120.0   1440.0     4.1
+4  Dammam  Tuesday  9999.0   2160.0     4.7
+5  Khobar   Monday     NaN    900.0     3.9
